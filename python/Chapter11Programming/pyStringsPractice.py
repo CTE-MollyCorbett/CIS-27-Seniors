@@ -78,3 +78,9 @@ print(destination[0] + " " + destination[7])            # Build an algorithm eve
 name = "Ryan"
 # print(name[4])              # Index Error - No index of 4
 print(name[len(name) - 1])
+
+# ---------------- Part 5 - Unicode ----------------
+print(chr(2766))
+print(ord("ↂ"))
+print(chr(9733))
+print(ord("❦"))
