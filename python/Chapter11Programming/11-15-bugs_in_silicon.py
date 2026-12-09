@@ -37,5 +37,3 @@ print("\nScale of the Problem")
 REPLACEMENT_COST = 475000000            # Amount of money Intel spent replacing faulty chips
 print("Intel's replacement cost: $%d" % REPLACEMENT_COST)
 print("In millions: $%3.0f million" % (REPLACEMENT_COST / 1000000))
-
-# ---------------------  ---------------------

@@ -14,16 +14,16 @@
 int1 = int(input("Enter an integer: "))
 int2 = int(input("Enter a second integer: "))
 intSum = int1 + int2
-print("The sum of the two integers is:", intSum)
+print("Sum:%22d" % intSum)
 intDif = int1 - int2
-print("The difference of the two integers is:", intDif)
+print("Difference:%15d" % intDif)
 intProd = int1 * int2
-print("The product of the two integers is:", intProd)
+print("Product:%18d" % intProd)
 intAvg = (int1 + int2) / 2
-print("The average of the two integers is: %.2f" % intAvg)
+print("Average: %19.2f" % intAvg)
 intDist = abs(int1 - int2)
-print("The distance betweent the two integers is:", intDist)
+print("Distance:%16d" % intDist)
 intMax = max(int1, int2)
-print("The larger integer is:", intMax)
+print("Maximum:%17d" % intMax)
 intMin = min(int1, int2)
-print("The smaller integer is:", intMin)
+print("Minimum:%17d" % intMin)
