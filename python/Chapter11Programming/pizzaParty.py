@@ -64,7 +64,8 @@ slicesNeeded = numGuests * slicesGuest
 numPizzas = ceil(slicesNeeded / SLICES_PIZZA)
 slicesLeft = (numPizzas * SLICES_PIZZA) - slicesNeeded
 subtotal = numPizzas * pizzaPrice
-total = subtotal * (1 + TAX_RATE)
+tax = subtotal * TAX_RATE
+total = subtotal + tax
 change = cash - total
 change = change * PENNY_DOLLAR
 dollarsLeft = change // PENNY_DOLLAR
@@ -80,18 +81,23 @@ penniesLeft = change
 # Print Planner
 print("\n\n")
 title = "PIZZA PARTY PLAN FOR " + name.upper()
-borderTop = "=" * (len(title) + 5)
-borderMid = "-" * (len(title) + 5)
+borderTop = "=" * len(title)
+borderMid = "-" * len(title)
+print(title)
 print(borderTop)
-print("Guests:%15d" % numGuests)
-print("Slices needed:%8d" % slicesNeeded)
-print("Pizzas to order:%6d" % numPizzas)
-print("Leftover slices:%6d" % slicesLeft)
+print("Guests:%19d" % numGuests)
+print("Slices needed:%12d" % slicesNeeded)
+print("Pizzas to order:%10d" % numPizzas)
+print("Leftover slices:%10d" % slicesLeft)
 print(borderMid)
-print("Subtotal:")
-print(change)
-print(dollarsLeft)
-print(quartersLeft)
-print(dimesLeft)
-print(nickelsLeft)
-print(penniesLeft)
+print("Subtotal:%17.2f" % subtotal)
+print("Tax:%22.2f" % tax)
+print("TOTAL:%20.2f" % total)
+print("Paid:%21d" % cash)
+print("Change:%19.2f" % change)
+print("\nGive back:", round(dollarsLeft), "dollars,", round(quartersLeft), "quarters,", round(dimesLeft), "dimes,", round(nickelsLeft), "nickels,", round(penniesLeft), "pennies.")
+
+# Questions at the end
+# 1) Total...|.126.26|
+# 2) It is safe because we are then working with whole numbers,
+#    and avoiding roundoff errors.
